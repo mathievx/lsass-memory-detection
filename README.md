@@ -1,7 +1,4 @@
----
-title: LSASS Memory Access Detection in Windows Environment
-date: November 2, 2025
----
+## LSASS Memory Access Detection in Windows Environment
 
 ## Purpose
 
